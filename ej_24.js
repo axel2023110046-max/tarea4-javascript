@@ -1,0 +1,9 @@
+function empiezanConA(arr) {
+  let res = [];
+  for (let i = 0; i < arr.length; i++) {
+    if (arr[i][0].toLowerCase() === "a") res.push(arr[i]);
+  }
+  return res;
+}
+
+console.log(empiezanConA(["beta", "alfa", "Arbol", "gama"]));
